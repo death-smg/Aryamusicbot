@@ -1,0 +1,7 @@
+.env
+*.session
+*.session-journal
+downloads/
+cache/
+logs.txt
+__pycache__/
